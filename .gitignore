@@ -1,0 +1,10 @@
+**/*.pdf
+**/*.bib
+**/*.bbl
+**/*.nav
+**/*.snm
+**/*.gz
+**/*.vrb
+**/*.zip
+**/pic/
+**/BIT.sty
